@@ -6,6 +6,12 @@ A simple programming academy website built with HTML and CSS.
 
 This project is a basic multi-page website for a programming academy. It introduces the academy, displays programming courses, and includes a registration page.
 
+## Live Demo
+
+You can view the live website here:
+
+[Programming Academy - Live Website](https://lyaafe.github.io/programming-Academy/)
+
 ## Pages
 
 - **Home:** Introduction to the academy.
